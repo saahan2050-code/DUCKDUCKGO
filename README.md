@@ -1,1 +1,13 @@
-# DUCKDUCKGO
+# AI Research Agent
+
+A single CrewAI agent that searches DuckDuckGo and writes a report, using Groq (`openai/gpt-oss-120b`) and Streamlit.
+
+## Deploy
+1. Get a free API key at https://console.groq.com/keys
+2. Upload these files to a GitHub repository.
+3. At https://share.streamlit.io create an app: branch `main`, main file `app.py`.
+4. In **Advanced settings**, choose Python 3.12 and add this secret:
+   `GROQ_API_KEY = "your-key"`
+5. Click **Deploy**.
+
+Never put your real key in GitHub.
