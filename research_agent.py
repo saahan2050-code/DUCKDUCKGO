@@ -27,7 +27,7 @@ def web_search(query: str) -> str:
 
 def run_research(topic: str, api_key: str) -> str:
     llm = LLM(
-        model="groq/openai/gpt-oss-120b",  # "groq/" tells CrewAI which provider to use
+        model="openai/gpt-oss-120b",  # "groq/" tells CrewAI which provider to use
         api_key=api_key,
         temperature=0.3,
         max_tokens=2500,
